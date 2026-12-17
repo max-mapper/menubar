@@ -8,6 +8,7 @@
 
 <h1 align="center">➖ Menubar</h1>
 <h4 align="center">High level way to create menubar desktop applications with Electron.</h4>
+<p align="center">For an actively maintained alternative, see <a href="https://github.com/gitify-app/electron-menubar">electron-menubar</a>.</p>
 
 <br /><br /><br />
 
