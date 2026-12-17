@@ -23,6 +23,8 @@ This module provides boilerplate for setting up a menubar application using Elec
 | :-----------------------------------------------------------: | :--------------------------------------------------------: | :------------------------------------------------------: |
 |                      macOS Mojave 10.14                       |                         Windows 10                         |                       Ubuntu 18.04                       |
 
+For an actively maintained fork with fixes for window positioning on Windows, see [electron-menubar](https://github.com/gitify-app/electron-menubar).
+
 ## Installation
 
 ```bash
