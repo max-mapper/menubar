@@ -8,6 +8,7 @@
 
 <h1 align="center">➖ Menubar</h1>
 <h4 align="center">High level way to create menubar desktop applications with Electron.</h4>
+<p align="center">For an actively maintained alternative, see <a href="https://github.com/gitify-app/electron-menubar">electron-menubar</a>.</p>
 
 <br /><br /><br />
 
@@ -22,8 +23,6 @@ This module provides boilerplate for setting up a menubar application using Elec
 | <img src="assets/screenshot-macos-dark.png" height="250px" /> | <img src="assets/screenshot-windows.png" height="250px" /> | <img src="assets/screenshot-linux.png" height="250px" /> |
 | :-----------------------------------------------------------: | :--------------------------------------------------------: | :------------------------------------------------------: |
 |                      macOS Mojave 10.14                       |                         Windows 10                         |                       Ubuntu 18.04                       |
-
-For an actively maintained fork with fixes for window positioning on Windows, see [electron-menubar](https://github.com/gitify-app/electron-menubar).
 
 ## Installation
 
